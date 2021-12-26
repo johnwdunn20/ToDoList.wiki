@@ -1,0 +1,17 @@
+        - Upate API
+            - Display weather for each coming day and the current weather with more details at the top
+        - Local Storage
+            - Save info
+            - Warn when not saved
+            - Clear local storage
+            - Repopulate everything - see if there's any easy way to do this
+        - Decorate the page more cleanly
+            - Look into google style sheets
+            - Other CSS
+        - Add a delete button
+            - For each item
+            - For the whole day
+            - For all days
+            - Add a reset button 
+        - Github
+            - Get github pages to work properly
